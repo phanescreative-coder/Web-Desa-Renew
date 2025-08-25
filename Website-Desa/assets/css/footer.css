@@ -1,0 +1,94 @@
+/* assets/css/footer.css */
+
+/* Background biru kalem */
+footer.bg-blue {
+  background-color: #1b7fccff;
+  color: #e5e5e5;
+  padding-top: 40px;
+  padding-bottom: 20px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Heading footer */
+footer h5 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #ffc107; /* kuning */
+  font-weight: bold;
+}
+
+/* Paragraf footer */
+footer p {
+  color: #e5e5e5;
+  margin: 0 0 10px 0;
+}
+
+/* List kontak */
+footer ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+footer ul li {
+  margin-bottom: 8px;
+}
+
+/* Link footer */
+footer ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+footer ul li a:hover {
+  color: #ffc107;
+  padding-left: 5px;
+}
+
+/* Garis horizontal */
+footer hr {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin: 20px 0;
+}
+
+/* Teks di tengah bawah footer */
+footer .text-center {
+  font-size: 14px;
+  color: #ccc;
+}
+
+/* Ikon sosial media */
+footer a.text-light {
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+footer a.text-light:hover {
+  color: #ffc107;
+}
+
+/* ============================= */
+/* Footer sticky wrapper */
+.page-wrapper {
+  min-height: 100vh;       /* tinggi minimal viewport */
+  display: flex;
+  flex-direction: column;
+}
+
+.page-content {
+  flex: 1;                 /* konten mengambil sisa space sebelum footer */
+}
+
+/* Responsif untuk layar kecil */
+@media (max-width: 767px) {
+  footer .row {
+    text-align: center;
+  }
+
+  footer .col-md-4 {
+    margin-bottom: 20px;
+  }
+}
